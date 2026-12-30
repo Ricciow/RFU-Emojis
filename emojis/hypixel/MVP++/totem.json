@@ -1,4 +1,7 @@
 {
   "messageReplacement": "☉_☉",
-  "textReplacement": "&b☉&e_&b☉"
+  "textReplacement": "&b☉&e_&b☉",
+  "keywords": [
+    "undying"
+  ]
 }

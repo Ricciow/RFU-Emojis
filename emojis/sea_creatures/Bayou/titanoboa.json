@@ -3,5 +3,8 @@
     "boa"
   ],
   "height": 16,
-  "ascent": 12
+  "ascent": 12,
+  "keywords": [
+    "snake"
+  ]
 }

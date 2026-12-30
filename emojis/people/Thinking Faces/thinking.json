@@ -1,4 +1,10 @@
 {
-  "aliases": ["thinking_face"],
-  "messageReplacement": "(0.o?)"
+  "aliases": [
+    "thinking_face"
+  ],
+  "messageReplacement": "(0.o?)",
+  "keywords": [
+    "hmm",
+    "think"
+  ]
 }

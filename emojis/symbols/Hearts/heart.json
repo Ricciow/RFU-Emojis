@@ -1,4 +1,11 @@
 {
-  "aliases": ["red_heart"],
-  "customTriggers": ["<3"]
+  "aliases": [
+    "red_heart"
+  ],
+  "customTriggers": [
+    "<3"
+  ],
+  "keywords": [
+    "love"
+  ]
 }

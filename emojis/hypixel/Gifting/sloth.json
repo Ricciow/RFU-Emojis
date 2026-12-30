@@ -1,4 +1,7 @@
 {
   "messageReplacement": "(・⊝・)",
-  "textReplacement": "&6(&8・&6⊝&8・&6)"
+  "textReplacement": "&6(&8・&6⊝&8・&6)",
+  "keywords": [
+    "simon"
+  ]
 }

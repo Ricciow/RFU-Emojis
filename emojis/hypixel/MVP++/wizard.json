@@ -1,4 +1,7 @@
 {
   "messageReplacement": "('-')⊃━☆ﾟ.*･｡ﾟ",
-  "textReplacement": "&e(&b'&e-&b'&e)⊃&c━&d☆ﾟ.*･｡ﾟ"
+  "textReplacement": "&e(&b'&e-&b'&e)⊃&c━&d☆ﾟ.*･｡ﾟ",
+  "keywords": [
+    "mage"
+  ]
 }

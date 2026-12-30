@@ -1,6 +1,13 @@
 {
   "useIdAsAlias": false,
-  "customTriggers": ["o/"],
+  "customTriggers": [
+    "o/"
+  ],
   "messageReplacement": "( ﾟ◡ﾟ)/",
-  "textReplacement": "&d( ﾟ◡ﾟ)/"
+  "textReplacement": "&d( ﾟ◡ﾟ)/",
+  "keywords": [
+    "hello",
+    "hi",
+    "bye"
+  ]
 }

@@ -4,5 +4,8 @@
     "jawbus",
     "jaw"
   ],
-  "spriteId": "lordjawbus"
+  "spriteId": "lordjawbus",
+  "keywords": [
+    "vial"
+  ]
 }

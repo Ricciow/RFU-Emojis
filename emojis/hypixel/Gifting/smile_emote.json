@@ -1,5 +1,11 @@
 {
   "useIdAsAlias": false,
-  "customTriggers": ["^-^"],
-  "textReplacement": "&a^-^"
+  "customTriggers": [
+    "^-^"
+  ],
+  "textReplacement": "&a^-^",
+  "keywords": [
+    "smile",
+    "happy"
+  ]
 }

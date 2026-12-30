@@ -1,4 +1,9 @@
 {
-  "customTriggers": ["Boo!"],
-  "textReplacement": "&6&lBoo!&r"
+  "customTriggers": [
+    "Boo!"
+  ],
+  "textReplacement": "&6&lBoo!&r",
+  "keywords": [
+    "ghost"
+  ]
 }

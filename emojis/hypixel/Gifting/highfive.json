@@ -1,5 +1,10 @@
 {
-  "customTriggers": ["h/"],
+  "customTriggers": [
+    "h/"
+  ],
   "messageReplacement": "ヽ(^◇^*)/",
-  "textReplacement": "&eヽ(^◇^*)/"
+  "textReplacement": "&eヽ(^◇^*)/",
+  "keywords": [
+    "high five"
+  ]
 }

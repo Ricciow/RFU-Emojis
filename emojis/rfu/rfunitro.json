@@ -1,5 +1,11 @@
 {
-  "aliases": ["server_booster"],
+  "aliases": [
+    "server_booster"
+  ],
   "listed": false,
-  "useIdAsAlias": false
+  "useIdAsAlias": false,
+  "keywords": [
+    "booster",
+    "nitro"
+  ]
 }

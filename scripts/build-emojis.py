@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 EMOJI_ID = re.compile(r"[a-z0-9_]+")
 EMOJI_ALIAS = re.compile(r"[a-z0-9_+-]+")
 FIELDS = {
-    "aliases", "customTriggers", "height", "ascent", "listed",
+    "aliases", "customTriggers", "keywords", "height", "ascent", "listed",
     "textReplacement", "messageReplacement", "spriteId", "category", "useIdAsAlias",
 }
 
@@ -36,6 +36,7 @@ def load_metadata(path):
     if any(not EMOJI_ALIAS.fullmatch(alias) for alias in aliases) or path.stem in aliases:
         raise ValueError("Aliases must use lowercase letters, digits, underscores, plus signs or hyphens and differ from the file name")
     string_list(metadata.get("customTriggers", []), "customTriggers")
+    string_list(metadata.get("keywords", []), "keywords")
 
     height = metadata.get("height", 8)
     ascent = metadata.get("ascent", 7)

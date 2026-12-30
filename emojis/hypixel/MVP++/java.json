@@ -1,4 +1,7 @@
 {
   "messageReplacement": "☕",
-  "textReplacement": "&b☕"
+  "textReplacement": "&b☕",
+  "keywords": [
+    "coffee"
+  ]
 }

@@ -1,4 +1,7 @@
 {
   "messageReplacement": "༼つ◕_◕༽つ",
-  "textReplacement": "&b༼つ◕_◕༽つ"
+  "textReplacement": "&b༼つ◕_◕༽つ",
+  "keywords": [
+    "give"
+  ]
 }

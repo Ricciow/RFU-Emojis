@@ -3,5 +3,8 @@
     "phantomfisher",
     "pfish"
   ],
-  "spriteId": "phantomfisher"
+  "spriteId": "phantomfisher",
+  "keywords": [
+    "ghost"
+  ]
 }

@@ -1,4 +1,9 @@
 {
-  "customTriggers": ["Boop!"],
-  "textReplacement": "&d&lBoop!&r"
+  "customTriggers": [
+    "Boop!"
+  ],
+  "textReplacement": "&d&lBoop!&r",
+  "keywords": [
+    "poke"
+  ]
 }

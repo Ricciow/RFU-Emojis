@@ -1,4 +1,10 @@
 {
-  "customTriggers": ["^*^"],
-  "messageReplacement": "^*^"
+  "customTriggers": [
+    "^*^"
+  ],
+  "messageReplacement": "^*^",
+  "keywords": [
+    "happy",
+    "shy"
+  ]
 }

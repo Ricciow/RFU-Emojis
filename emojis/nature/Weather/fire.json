@@ -1,5 +1,9 @@
 {
   "aliases": [
     "flame"
+  ],
+  "keywords": [
+    "lit",
+    "hot"
   ]
 }
